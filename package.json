@@ -1,0 +1,26 @@
+{
+  "name": "clack-bun-demo",
+  "module": "index.ts",
+  "type": "module",
+  "bin": {
+    "clack-bun": "./dist/cli.js"
+  },
+  "scripts": {
+    "dev": "bun run src/cli.ts",
+    "build": "bun build ./src/cli.ts --outdir dist"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "@clack/prompts": "^0.11.0",
+    "np": "2.16.1",
+    "timers": "^0.1.1"
+  },
+  "publishConfig": {
+    "access": "restricted"
+  }
+}
